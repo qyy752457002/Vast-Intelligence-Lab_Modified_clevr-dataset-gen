@@ -1,0 +1,811 @@
+ALSA lib confmisc.c:767:(parse_card) cannot find card '0'
+ALSA lib conf.c:4555:(_snd_config_evaluate) function snd_func_card_driver returned error: No such file or directory
+ALSA lib confmisc.c:392:(snd_func_concat) error evaluating strings
+ALSA lib conf.c:4555:(_snd_config_evaluate) function snd_func_concat returned error: No such file or directory
+ALSA lib confmisc.c:1246:(snd_func_refer) error evaluating name
+ALSA lib conf.c:4555:(_snd_config_evaluate) function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5034:(snd_config_expand) Evaluate error: No such file or directory
+ALSA lib pcm.c:2565:(snd_pcm_open_noupdate) Unknown PCM default
+AL lib: (EE) ALCplaybackAlsa_open: Could not open playback device 'default': No such file or directory
+found bundled python: /gs/home/vlm/NIPS_2026/blender-2.78c-linux-glibc219-x86_64/2.78/python
+read blend: data/base_scene.blend
+convertViewVec: called in an invalid context
+convertViewVec: called in an invalid context
+convertViewVec: called in an invalid context
+Fra:1 Mem:57.80M (0.00M, Peak 57.80M) | Time:00:00.00 | Preparing Scene data
+Fra:1 Mem:62.43M (0.00M, Peak 62.73M) | Time:00:00.01 | Preparing Scene data
+Fra:1 Mem:62.43M (0.00M, Peak 62.73M) | Time:00:00.01 | Creating Shadowbuffers
+Fra:1 Mem:62.43M (0.00M, Peak 62.73M) | Time:00:00.01 | Raytree.. preparing
+Fra:1 Mem:67.33M (0.00M, Peak 67.33M) | Time:00:00.02 | Raytree.. building
+Fra:1 Mem:67.06M (0.00M, Peak 74.73M) | Time:00:00.07 | Raytree finished
+Fra:1 Mem:67.06M (0.00M, Peak 74.73M) | Time:00:00.07 | Creating Environment maps
+Fra:1 Mem:67.06M (0.00M, Peak 74.73M) | Time:00:00.07 | Caching Point Densities
+Fra:1 Mem:67.06M (0.00M, Peak 74.73M) | Time:00:00.07 | Sce: Scene Ve:34476 Fa:35713 La:1
+Fra:1 Mem:67.06M (0.00M, Peak 74.73M) | Time:00:00.07 | Loading voxel datasets
+Fra:1 Mem:67.06M (0.00M, Peak 74.73M) | Time:00:00.07 | Sce: Scene Ve:34476 Fa:35713 La:1
+Fra:1 Mem:67.06M (0.00M, Peak 74.73M) | Time:00:00.07 | Sce: Scene Ve:34476 Fa:35713 La:1
+Fra:1 Mem:67.06M (0.00M, Peak 74.73M) | Time:00:00.07 | Volume preprocessing
+Fra:1 Mem:67.06M (0.00M, Peak 74.73M) | Time:00:00.07 | Sce: Scene Ve:34476 Fa:35713 La:1
+Fra:1 Mem:67.06M (0.00M, Peak 74.73M) | Time:00:00.07 | Sce: Scene Ve:34476 Fa:35713 La:1
+Fra:1 Mem:125.24M (0.00M, Peak 142.15M) | Time:00:00.12 | Scene, Part 40-40
+Fra:1 Mem:124.61M (0.00M, Peak 142.15M) | Time:00:00.12 | Scene, Part 33-40
+Fra:1 Mem:123.36M (0.00M, Peak 142.15M) | Time:00:00.12 | Scene, Part 23-40
+Fra:1 Mem:122.11M (0.00M, Peak 142.15M) | Time:00:00.12 | Scene, Part 25-40
+Fra:1 Mem:120.86M (0.00M, Peak 142.15M) | Time:00:00.12 | Scene, Part 8-40
+Fra:1 Mem:119.61M (0.00M, Peak 142.15M) | Time:00:00.12 | Scene, Part 15-40
+Fra:1 Mem:118.36M (0.00M, Peak 142.15M) | Time:00:00.12 | Scene, Part 30-40
+Fra:1 Mem:116.36M (0.00M, Peak 142.15M) | Time:00:00.12 | Scene, Part 32-40
+Fra:1 Mem:115.10M (0.00M, Peak 142.15M) | Time:00:00.12 | Scene, Part 34-40
+Fra:1 Mem:114.48M (0.00M, Peak 142.15M) | Time:00:00.12 | Scene, Part 22-40
+Fra:1 Mem:113.23M (0.00M, Peak 142.15M) | Time:00:00.12 | Scene, Part 14-40
+Fra:1 Mem:111.98M (0.00M, Peak 142.15M) | Time:00:00.12 | Scene, Part 20-40
+Fra:1 Mem:110.73M (0.00M, Peak 142.15M) | Time:00:00.12 | Scene, Part 36-40
+Fra:1 Mem:110.10M (0.00M, Peak 142.15M) | Time:00:00.12 | Scene, Part 39-40
+Fra:1 Mem:109.47M (0.00M, Peak 142.15M) | Time:00:00.12 | Scene, Part 35-40
+Fra:1 Mem:108.85M (0.00M, Peak 142.15M) | Time:00:00.12 | Scene, Part 29-40
+Fra:1 Mem:106.85M (0.00M, Peak 142.15M) | Time:00:00.12 | Scene, Part 28-40
+Fra:1 Mem:105.60M (0.00M, Peak 142.15M) | Time:00:00.12 | Scene, Part 21-40
+Fra:1 Mem:103.60M (0.00M, Peak 142.15M) | Time:00:00.12 | Scene, Part 19-40
+Fra:1 Mem:102.34M (0.00M, Peak 142.15M) | Time:00:00.12 | Scene, Part 10-40
+Fra:1 Mem:101.09M (0.00M, Peak 142.15M) | Time:00:00.12 | Scene, Part 18-40
+Fra:1 Mem:99.84M (0.00M, Peak 142.15M) | Time:00:00.12 | Scene, Part 11-40
+Fra:1 Mem:98.59M (0.00M, Peak 142.15M) | Time:00:00.12 | Scene, Part 27-40
+Fra:1 Mem:93.59M (0.00M, Peak 142.15M) | Time:00:00.13 | Scene, Part 17-40
+Fra:1 Mem:91.59M (0.00M, Peak 142.15M) | Time:00:00.13 | Scene, Part 6-40
+Fra:1 Mem:90.34M (0.00M, Peak 142.15M) | Time:00:00.13 | Scene, Part 38-40
+Fra:1 Mem:89.09M (0.00M, Peak 142.15M) | Time:00:00.13 | Scene, Part 37-40
+Fra:1 Mem:87.09M (0.00M, Peak 142.15M) | Time:00:00.13 | Scene, Part 31-40
+Fra:1 Mem:85.83M (0.00M, Peak 142.15M) | Time:00:00.13 | Scene, Part 16-40
+Fra:1 Mem:84.58M (0.00M, Peak 142.15M) | Time:00:00.13 | Scene, Part 13-40
+Fra:1 Mem:83.33M (0.00M, Peak 142.15M) | Time:00:00.13 | Scene, Part 12-40
+Fra:1 Mem:82.08M (0.00M, Peak 142.15M) | Time:00:00.13 | Scene, Part 5-40
+Fra:1 Mem:80.83M (0.00M, Peak 142.15M) | Time:00:00.13 | Scene, Part 24-40
+Fra:1 Mem:79.58M (0.00M, Peak 142.15M) | Time:00:00.13 | Scene, Part 9-40
+Fra:1 Mem:78.33M (0.00M, Peak 142.15M) | Time:00:00.13 | Scene, Part 26-40
+Fra:1 Mem:76.33M (0.00M, Peak 142.15M) | Time:00:00.13 | Scene, Part 7-40
+Fra:1 Mem:74.33M (0.00M, Peak 142.15M) | Time:00:00.13 | Scene, Part 4-40
+Fra:1 Mem:72.33M (0.00M, Peak 142.15M) | Time:00:00.14 | Scene, Part 3-40
+Fra:1 Mem:70.32M (0.00M, Peak 142.15M) | Time:00:00.14 | Scene, Part 2-40
+Fra:1 Mem:68.32M (0.00M, Peak 142.15M) | Time:00:00.15 | Scene, Part 1-40
+Fra:1 Mem:57.71M (0.00M, Peak 142.15M) | Time:00:00.16 | Sce: Scene Ve:34476 Fa:35713 La:1
+Saved: '/tmp/tmpoqsl7xae.png'
+ Time: 00:00.36 (Saving: 00:00.19)
+
+Fra:1 Mem:57.75M (0.00M, Peak 67.13M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Area
+Fra:1 Mem:57.75M (0.00M, Peak 67.13M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Ground
+Fra:1 Mem:57.82M (0.00M, Peak 67.13M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Empty
+Fra:1 Mem:57.82M (0.00M, Peak 67.13M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Lamp_Back
+Fra:1 Mem:57.82M (0.00M, Peak 67.13M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Lamp_Fill
+Fra:1 Mem:57.82M (0.00M, Peak 67.13M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Lamp_Key
+Fra:1 Mem:57.82M (0.00M, Peak 67.13M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Camera
+Fra:1 Mem:57.82M (0.00M, Peak 67.13M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Sphere_0
+Fra:1 Mem:59.09M (0.00M, Peak 67.13M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Sphere_1
+Fra:1 Mem:60.60M (0.00M, Peak 67.13M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | SmoothCube_v2_0
+Fra:1 Mem:60.91M (0.00M, Peak 67.13M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Initializing
+Fra:1 Mem:60.91M (0.00M, Peak 67.13M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:60.91M (0.00M, Peak 67.13M) | Time:00:00.19 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Waiting for render to start
+Fra:1 Mem:60.91M (0.00M, Peak 67.13M) | Time:00:00.19 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Scene
+Fra:1 Mem:60.91M (0.00M, Peak 67.13M) | Time:00:00.19 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Shaders
+Fra:1 Mem:61.41M (0.00M, Peak 67.13M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Background
+Fra:1 Mem:61.41M (0.00M, Peak 67.13M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Camera
+Fra:1 Mem:61.41M (0.00M, Peak 67.13M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Meshes Flags
+Fra:1 Mem:61.41M (0.00M, Peak 67.13M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Objects
+Fra:1 Mem:61.41M (0.00M, Peak 67.13M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:61.41M (0.00M, Peak 67.13M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:61.41M (0.00M, Peak 67.13M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Meshes
+Fra:1 Mem:62.48M (0.00M, Peak 67.13M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:62.72M (0.00M, Peak 67.13M) | Time:00:00.22 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:62.72M (0.00M, Peak 67.13M) | Time:00:00.22 | Mem:0.24M, Peak:0.24M | Scene, RenderLayer | Updating Scene BVH | Building
+Fra:1 Mem:62.72M (0.00M, Peak 67.13M) | Time:00:00.22 | Mem:0.24M, Peak:0.24M | Scene, RenderLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:66.75M (0.00M, Peak 67.13M) | Time:00:00.26 | Mem:0.24M, Peak:0.24M | Scene, RenderLayer | Updating Scene BVH | Packing BVH triangles and strands
+Fra:1 Mem:70.51M (0.00M, Peak 70.51M) | Time:00:00.27 | Mem:0.24M, Peak:0.24M | Scene, RenderLayer | Updating Scene BVH | Packing BVH nodes
+Fra:1 Mem:68.36M (0.00M, Peak 71.58M) | Time:00:00.27 | Mem:0.24M, Peak:0.24M | Scene, RenderLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:68.62M (0.00M, Peak 71.58M) | Time:00:00.28 | Mem:5.88M, Peak:5.88M | Scene, RenderLayer | Updating Mesh | Computing normals
+Fra:1 Mem:71.05M (0.00M, Peak 71.58M) | Time:00:00.28 | Mem:5.88M, Peak:5.88M | Scene, RenderLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:70.78M (0.00M, Peak 71.58M) | Time:00:00.28 | Mem:8.30M, Peak:8.30M | Scene, RenderLayer | Updating Objects Flags
+Fra:1 Mem:70.78M (0.00M, Peak 71.58M) | Time:00:00.28 | Mem:8.30M, Peak:8.30M | Scene, RenderLayer | Updating Images
+Fra:1 Mem:70.78M (0.00M, Peak 71.58M) | Time:00:00.28 | Mem:8.30M, Peak:8.30M | Scene, RenderLayer | Updating Camera Volume
+Fra:1 Mem:70.78M (0.00M, Peak 71.58M) | Time:00:00.28 | Mem:8.30M, Peak:8.30M | Scene, RenderLayer | Updating Hair Systems
+Fra:1 Mem:70.78M (0.00M, Peak 71.58M) | Time:00:00.28 | Mem:8.30M, Peak:8.30M | Scene, RenderLayer | Updating Hair settings | Copying Hair settings to device
+Fra:1 Mem:70.78M (0.00M, Peak 71.58M) | Time:00:00.28 | Mem:8.30M, Peak:8.30M | Scene, RenderLayer | Updating Lookup Tables
+Fra:1 Mem:70.78M (0.00M, Peak 71.58M) | Time:00:00.28 | Mem:8.55M, Peak:8.55M | Scene, RenderLayer | Updating Lights
+Fra:1 Mem:70.78M (0.00M, Peak 71.58M) | Time:00:00.28 | Mem:8.55M, Peak:8.55M | Scene, RenderLayer | Updating Lights | Computing distribution
+Fra:1 Mem:70.78M (0.00M, Peak 71.58M) | Time:00:00.28 | Mem:8.55M, Peak:8.55M | Scene, RenderLayer | Updating Particle Systems
+Fra:1 Mem:70.78M (0.00M, Peak 71.58M) | Time:00:00.28 | Mem:8.55M, Peak:8.55M | Scene, RenderLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:70.78M (0.00M, Peak 71.58M) | Time:00:00.28 | Mem:8.55M, Peak:8.55M | Scene, RenderLayer | Updating Integrator
+Fra:1 Mem:70.82M (0.00M, Peak 71.58M) | Time:00:00.28 | Mem:8.59M, Peak:8.59M | Scene, RenderLayer | Updating Film
+Fra:1 Mem:70.82M (0.00M, Peak 71.58M) | Time:00:00.28 | Mem:8.59M, Peak:8.59M | Scene, RenderLayer | Updating Lookup Tables
+Fra:1 Mem:70.82M (0.00M, Peak 71.58M) | Time:00:00.28 | Mem:8.59M, Peak:8.59M | Scene, RenderLayer | Updating Baking
+Fra:1 Mem:70.82M (0.00M, Peak 71.58M) | Time:00:00.28 | Mem:8.59M, Peak:8.59M | Scene, RenderLayer | Updating Device | Writing constant memory
+Fra:1 Mem:70.82M (0.00M, Peak 71.58M) | Time:00:00.28 | Mem:8.59M, Peak:8.59M | Scene, RenderLayer | Path Tracing Tile 0/40, Sample 0/512
+Fra:1 Mem:73.07M (0.00M, Peak 74.33M) | Time:00:00.28 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 1/40, Sample 0/512
+Fra:1 Mem:70.82M (0.00M, Peak 75.33M) | Time:00:00.85 | Remaining:00:20.80 | Mem:8.59M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 1/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:00.85 | Remaining:00:20.91 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 2/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:01.28 | Remaining:00:19.98 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 2/40, Sample 405/512
+Fra:1 Mem:70.82M (0.00M, Peak 75.33M) | Time:00:01.40 | Remaining:00:19.86 | Mem:8.59M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 2/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:01.40 | Remaining:00:19.92 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 3/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:01.97 | Remaining:00:19.46 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 4/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:02.28 | Remaining:00:19.20 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 4/40, Sample 277/512
+Fra:1 Mem:70.82M (0.00M, Peak 75.33M) | Time:00:02.55 | Remaining:00:19.00 | Mem:8.59M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 4/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:02.55 | Remaining:00:19.03 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 5/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:03.13 | Remaining:00:18.50 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 6/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:03.28 | Remaining:00:18.30 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 6/40, Sample 146/512
+Fra:1 Mem:70.82M (0.00M, Peak 75.33M) | Time:00:03.68 | Remaining:00:17.82 | Mem:8.59M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 6/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:03.68 | Remaining:00:17.85 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 7/40, Sample 512/512
+Fra:1 Mem:71.95M (0.00M, Peak 75.33M) | Time:00:04.22 | Remaining:00:17.14 | Mem:9.72M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 8/40, Sample 512/512
+Fra:1 Mem:71.95M (0.00M, Peak 75.33M) | Time:00:04.28 | Remaining:00:17.18 | Mem:9.72M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 8/40, Sample 84/512
+Fra:1 Mem:70.82M (0.00M, Peak 75.33M) | Time:00:04.62 | Remaining:00:17.37 | Mem:8.59M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 8/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:04.63 | Remaining:00:17.38 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 9/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:05.19 | Remaining:00:16.76 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 10/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:05.28 | Remaining:00:16.69 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 10/40, Sample 75/512
+Fra:1 Mem:70.82M (0.00M, Peak 75.33M) | Time:00:05.81 | Remaining:00:16.30 | Mem:8.59M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 10/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:05.81 | Remaining:00:16.31 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 11/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:06.29 | Remaining:00:16.38 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 11/40, Sample 284/512
+Fra:1 Mem:70.82M (0.00M, Peak 75.33M) | Time:00:06.66 | Remaining:00:16.41 | Mem:8.59M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 11/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:06.67 | Remaining:00:16.42 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 12/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:07.29 | Remaining:00:16.63 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 12/40, Sample 315/512
+Fra:1 Mem:70.82M (0.00M, Peak 75.33M) | Time:00:07.68 | Remaining:00:16.71 | Mem:8.59M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 12/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:07.68 | Remaining:00:16.72 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 13/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:08.29 | Remaining:00:16.66 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 13/40, Sample 344/512
+Fra:1 Mem:70.82M (0.00M, Peak 75.33M) | Time:00:08.59 | Remaining:00:16.61 | Mem:8.59M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 13/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:08.59 | Remaining:00:16.62 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 14/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:09.23 | Remaining:00:15.90 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 15/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:09.29 | Remaining:00:15.82 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 15/40, Sample 52/512
+Fra:1 Mem:70.82M (0.00M, Peak 75.33M) | Time:00:09.80 | Remaining:00:15.10 | Mem:8.59M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 15/40, Sample 512/512
+Fra:1 Mem:71.95M (0.00M, Peak 75.33M) | Time:00:09.80 | Remaining:00:15.10 | Mem:9.72M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 16/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:10.23 | Remaining:00:14.92 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 17/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:10.29 | Remaining:00:14.85 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 17/40, Sample 49/512
+Fra:1 Mem:70.82M (0.00M, Peak 75.33M) | Time:00:10.80 | Remaining:00:14.13 | Mem:8.59M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 17/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:10.80 | Remaining:00:14.13 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 18/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:11.29 | Remaining:00:13.56 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 18/40, Sample 409/512
+Fra:1 Mem:70.82M (0.00M, Peak 75.33M) | Time:00:11.41 | Remaining:00:13.42 | Mem:8.59M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 18/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:11.42 | Remaining:00:13.42 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 19/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:12.29 | Remaining:00:13.08 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 19/40, Sample 484/512
+Fra:1 Mem:70.82M (0.00M, Peak 75.33M) | Time:00:12.34 | Remaining:00:13.06 | Mem:8.59M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 19/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:12.35 | Remaining:00:13.07 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 20/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:13.23 | Remaining:00:12.60 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 21/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:13.29 | Remaining:00:12.59 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 21/40, Sample 28/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:14.29 | Remaining:00:12.27 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 21/40, Sample 507/512
+Fra:1 Mem:70.82M (0.00M, Peak 75.33M) | Time:00:14.30 | Remaining:00:12.26 | Mem:8.59M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 21/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:14.31 | Remaining:00:12.27 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 22/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:14.97 | Remaining:00:11.53 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 23/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:15.29 | Remaining:00:11.10 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 23/40, Sample 284/512
+Fra:1 Mem:70.82M (0.00M, Peak 75.33M) | Time:00:15.55 | Remaining:00:10.75 | Mem:8.59M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 23/40, Sample 512/512
+Fra:1 Mem:71.95M (0.00M, Peak 75.33M) | Time:00:15.55 | Remaining:00:10.76 | Mem:9.72M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 24/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:15.99 | Remaining:00:10.47 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 25/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:16.29 | Remaining:00:10.05 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 25/40, Sample 274/512
+Fra:1 Mem:70.82M (0.00M, Peak 75.33M) | Time:00:16.56 | Remaining:00:09.69 | Mem:8.59M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 25/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:16.56 | Remaining:00:09.69 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 26/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:17.13 | Remaining:00:08.94 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 27/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:17.29 | Remaining:00:08.82 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 27/40, Sample 96/512
+Fra:1 Mem:70.82M (0.00M, Peak 75.33M) | Time:00:17.97 | Remaining:00:08.32 | Mem:8.59M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 27/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:17.98 | Remaining:00:08.32 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 28/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:18.29 | Remaining:00:08.09 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 28/40, Sample 193/512
+Fra:1 Mem:70.82M (0.00M, Peak 75.33M) | Time:00:18.82 | Remaining:00:07.69 | Mem:8.59M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 28/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:18.82 | Remaining:00:07.69 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 29/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:19.29 | Remaining:00:07.16 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 29/40, Sample 376/512
+Fra:1 Mem:70.82M (0.00M, Peak 75.33M) | Time:00:19.47 | Remaining:00:06.97 | Mem:8.59M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 29/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:19.47 | Remaining:00:06.97 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 30/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:20.06 | Remaining:00:06.24 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 31/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:20.29 | Remaining:00:05.95 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 31/40, Sample 206/512
+Fra:1 Mem:70.82M (0.00M, Peak 75.33M) | Time:00:20.64 | Remaining:00:05.52 | Mem:8.59M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 31/40, Sample 512/512
+Fra:1 Mem:71.95M (0.00M, Peak 75.33M) | Time:00:20.64 | Remaining:00:05.52 | Mem:9.72M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 32/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:21.07 | Remaining:00:05.19 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 33/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:21.29 | Remaining:00:04.94 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 33/40, Sample 183/512
+Fra:1 Mem:70.82M (0.00M, Peak 75.33M) | Time:00:21.70 | Remaining:00:04.49 | Mem:8.59M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 33/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:21.70 | Remaining:00:04.49 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 34/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:22.29 | Remaining:00:03.79 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 34/40, Sample 505/512
+Fra:1 Mem:70.82M (0.00M, Peak 75.33M) | Time:00:22.30 | Remaining:00:03.78 | Mem:8.59M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 34/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:22.31 | Remaining:00:03.78 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 35/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:22.90 | Remaining:00:03.08 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 36/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:23.29 | Remaining:00:02.62 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 36/40, Sample 338/512
+Fra:1 Mem:70.82M (0.00M, Peak 75.33M) | Time:00:23.50 | Remaining:00:02.39 | Mem:8.59M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 36/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:23.51 | Remaining:00:02.39 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 37/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:24.13 | Remaining:00:01.70 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 38/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:24.29 | Remaining:00:01.52 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 38/40, Sample 130/512
+Fra:1 Mem:70.82M (0.00M, Peak 75.33M) | Time:00:24.76 | Remaining:00:01.02 | Mem:8.59M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 38/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:24.77 | Remaining:00:01.02 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 39/40, Sample 512/512
+Fra:1 Mem:73.07M (0.00M, Peak 75.33M) | Time:00:25.29 | Remaining:00:00.42 | Mem:10.84M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 39/40, Sample 447/512
+Fra:1 Mem:70.82M (0.00M, Peak 75.33M) | Time:00:25.37 | Remaining:00:00.33 | Mem:8.59M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 39/40, Sample 512/512
+Fra:1 Mem:71.95M (0.00M, Peak 75.33M) | Time:00:25.38 | Remaining:00:00.33 | Mem:9.72M, Peak:10.84M | Scene, RenderLayer | Path Tracing Tile 40/40, Sample 512/512
+Fra:1 Mem:70.82M (0.00M, Peak 75.33M) | Time:00:25.83 | Mem:8.59M, Peak:10.84M | Scene, RenderLayer | Finished
+Fra:1 Mem:58.01M (0.00M, Peak 75.33M) | Time:00:25.90 | Sce: Scene Ve:0 Fa:0 La:0
+Saved: '../output/images/CLEVR_new_002070.png'
+ Time: 00:26.27 (Saving: 00:00.36)
+
+read blend: data/base_scene.blend
+convertViewVec: called in an invalid context
+convertViewVec: called in an invalid context
+convertViewVec: called in an invalid context
+Fra:1 Mem:56.67M (0.00M, Peak 56.67M) | Time:00:00.00 | Preparing Scene data
+Fra:1 Mem:60.00M (0.00M, Peak 60.30M) | Time:00:00.02 | Preparing Scene data
+Fra:1 Mem:60.00M (0.00M, Peak 60.30M) | Time:00:00.02 | Creating Shadowbuffers
+Fra:1 Mem:60.00M (0.00M, Peak 60.30M) | Time:00:00.02 | Raytree.. preparing
+Fra:1 Mem:63.41M (0.00M, Peak 63.41M) | Time:00:00.02 | Raytree.. building
+Fra:1 Mem:63.22M (0.00M, Peak 68.53M) | Time:00:00.08 | Raytree finished
+Fra:1 Mem:63.22M (0.00M, Peak 68.53M) | Time:00:00.08 | Creating Environment maps
+Fra:1 Mem:63.22M (0.00M, Peak 68.53M) | Time:00:00.08 | Caching Point Densities
+Fra:1 Mem:63.22M (0.00M, Peak 68.53M) | Time:00:00.08 | Sce: Scene Ve:22866 Fa:24780 La:1
+Fra:1 Mem:63.22M (0.00M, Peak 68.53M) | Time:00:00.08 | Loading voxel datasets
+Fra:1 Mem:63.22M (0.00M, Peak 68.53M) | Time:00:00.08 | Sce: Scene Ve:22866 Fa:24780 La:1
+Fra:1 Mem:63.23M (0.00M, Peak 68.53M) | Time:00:00.08 | Sce: Scene Ve:22866 Fa:24780 La:1
+Fra:1 Mem:63.23M (0.00M, Peak 68.53M) | Time:00:00.08 | Volume preprocessing
+Fra:1 Mem:63.23M (0.00M, Peak 68.53M) | Time:00:00.08 | Sce: Scene Ve:22866 Fa:24780 La:1
+Fra:1 Mem:63.23M (0.00M, Peak 68.53M) | Time:00:00.08 | Sce: Scene Ve:22866 Fa:24780 La:1
+Fra:1 Mem:135.65M (0.00M, Peak 138.28M) | Time:00:00.12 | Scene, Part 35-40
+Fra:1 Mem:135.02M (0.00M, Peak 138.28M) | Time:00:00.12 | Scene, Part 2-40
+Fra:1 Mem:133.77M (0.00M, Peak 138.28M) | Time:00:00.12 | Scene, Part 34-40
+Fra:1 Mem:133.15M (0.00M, Peak 138.28M) | Time:00:00.12 | Scene, Part 40-40
+Fra:1 Mem:132.52M (0.00M, Peak 138.28M) | Time:00:00.12 | Scene, Part 39-40
+Fra:1 Mem:131.14M (0.00M, Peak 138.28M) | Time:00:00.12 | Scene, Part 36-40
+Fra:1 Mem:128.27M (0.00M, Peak 138.28M) | Time:00:00.12 | Scene, Part 1-40
+Fra:1 Mem:127.02M (0.00M, Peak 138.28M) | Time:00:00.12 | Scene, Part 29-40
+Fra:1 Mem:123.52M (0.00M, Peak 138.28M) | Time:00:00.12 | Scene, Part 6-40
+Fra:1 Mem:121.52M (0.00M, Peak 138.28M) | Time:00:00.12 | Scene, Part 38-40
+Fra:1 Mem:120.27M (0.00M, Peak 138.28M) | Time:00:00.12 | Scene, Part 14-40
+Fra:1 Mem:119.01M (0.00M, Peak 138.28M) | Time:00:00.13 | Scene, Part 16-40
+Fra:1 Mem:116.26M (0.00M, Peak 138.28M) | Time:00:00.13 | Scene, Part 25-40
+Fra:1 Mem:115.01M (0.00M, Peak 138.28M) | Time:00:00.13 | Scene, Part 32-40
+Fra:1 Mem:112.26M (0.00M, Peak 138.28M) | Time:00:00.13 | Scene, Part 12-40
+Fra:1 Mem:110.26M (0.00M, Peak 138.28M) | Time:00:00.13 | Scene, Part 3-40
+Fra:1 Mem:106.01M (0.00M, Peak 138.28M) | Time:00:00.13 | Scene, Part 20-40
+Fra:1 Mem:104.01M (0.00M, Peak 138.28M) | Time:00:00.13 | Scene, Part 19-40
+Fra:1 Mem:102.01M (0.00M, Peak 138.28M) | Time:00:00.13 | Scene, Part 4-40
+Fra:1 Mem:100.01M (0.00M, Peak 138.28M) | Time:00:00.13 | Scene, Part 7-40
+Fra:1 Mem:98.76M (0.00M, Peak 138.28M) | Time:00:00.13 | Scene, Part 9-40
+Fra:1 Mem:96.76M (0.00M, Peak 138.28M) | Time:00:00.13 | Scene, Part 28-40
+Fra:1 Mem:94.75M (0.00M, Peak 138.28M) | Time:00:00.13 | Scene, Part 37-40
+Fra:1 Mem:92.00M (0.00M, Peak 138.28M) | Time:00:00.13 | Scene, Part 23-40
+Fra:1 Mem:90.75M (0.00M, Peak 138.28M) | Time:00:00.13 | Scene, Part 26-40
+Fra:1 Mem:88.75M (0.00M, Peak 138.28M) | Time:00:00.13 | Scene, Part 31-40
+Fra:1 Mem:87.50M (0.00M, Peak 138.28M) | Time:00:00.13 | Scene, Part 33-40
+Fra:1 Mem:86.25M (0.00M, Peak 138.28M) | Time:00:00.13 | Scene, Part 24-40
+Fra:1 Mem:85.00M (0.00M, Peak 138.28M) | Time:00:00.13 | Scene, Part 30-40
+Fra:1 Mem:83.75M (0.00M, Peak 138.28M) | Time:00:00.13 | Scene, Part 22-40
+Fra:1 Mem:82.50M (0.00M, Peak 138.28M) | Time:00:00.13 | Scene, Part 27-40
+Fra:1 Mem:80.50M (0.00M, Peak 138.28M) | Time:00:00.13 | Scene, Part 18-40
+Fra:1 Mem:78.50M (0.00M, Peak 138.28M) | Time:00:00.14 | Scene, Part 8-40
+Fra:1 Mem:75.74M (0.00M, Peak 138.28M) | Time:00:00.14 | Scene, Part 21-40
+Fra:1 Mem:74.49M (0.00M, Peak 138.28M) | Time:00:00.14 | Scene, Part 17-40
+Fra:1 Mem:72.49M (0.00M, Peak 138.28M) | Time:00:00.14 | Scene, Part 10-40
+Fra:1 Mem:70.49M (0.00M, Peak 138.28M) | Time:00:00.15 | Scene, Part 13-40
+Fra:1 Mem:68.49M (0.00M, Peak 138.28M) | Time:00:00.15 | Scene, Part 5-40
+Fra:1 Mem:66.49M (0.00M, Peak 138.28M) | Time:00:00.15 | Scene, Part 15-40
+Fra:1 Mem:64.49M (0.00M, Peak 138.28M) | Time:00:00.16 | Scene, Part 11-40
+Fra:1 Mem:56.56M (0.00M, Peak 138.28M) | Time:00:00.16 | Sce: Scene Ve:22866 Fa:24780 La:1
+Saved: '/tmp/tmpilmfrie5.png'
+ Time: 00:00.34 (Saving: 00:00.17)
+
+Fra:1 Mem:56.60M (0.00M, Peak 65.99M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Area
+Fra:1 Mem:56.60M (0.00M, Peak 65.99M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Ground
+Fra:1 Mem:56.67M (0.00M, Peak 65.99M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Empty
+Fra:1 Mem:56.67M (0.00M, Peak 65.99M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Lamp_Back
+Fra:1 Mem:56.67M (0.00M, Peak 65.99M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Lamp_Fill
+Fra:1 Mem:56.67M (0.00M, Peak 65.99M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Lamp_Key
+Fra:1 Mem:56.67M (0.00M, Peak 65.99M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Camera
+Fra:1 Mem:56.67M (0.00M, Peak 65.99M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | SmoothCube_v2_0
+Fra:1 Mem:57.03M (0.00M, Peak 65.99M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Sphere_0
+Fra:1 Mem:58.54M (0.00M, Peak 65.99M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | SmoothCube_v2_1
+Fra:1 Mem:58.85M (0.00M, Peak 65.99M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Initializing
+Fra:1 Mem:58.85M (0.00M, Peak 65.99M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:58.85M (0.00M, Peak 65.99M) | Time:00:00.19 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Waiting for render to start
+Fra:1 Mem:58.85M (0.00M, Peak 65.99M) | Time:00:00.19 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Scene
+Fra:1 Mem:58.85M (0.00M, Peak 65.99M) | Time:00:00.19 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Shaders
+Fra:1 Mem:59.10M (0.00M, Peak 65.99M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Background
+Fra:1 Mem:59.10M (0.00M, Peak 65.99M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Camera
+Fra:1 Mem:59.10M (0.00M, Peak 65.99M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Meshes Flags
+Fra:1 Mem:59.10M (0.00M, Peak 65.99M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Objects
+Fra:1 Mem:59.10M (0.00M, Peak 65.99M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:59.10M (0.00M, Peak 65.99M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:59.10M (0.00M, Peak 65.99M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Meshes
+Fra:1 Mem:59.82M (0.00M, Peak 65.99M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:60.12M (0.00M, Peak 65.99M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:60.12M (0.00M, Peak 65.99M) | Time:00:00.20 | Mem:0.30M, Peak:0.30M | Scene, RenderLayer | Updating Scene BVH | Building
+Fra:1 Mem:60.12M (0.00M, Peak 65.99M) | Time:00:00.20 | Mem:0.30M, Peak:0.30M | Scene, RenderLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:62.82M (0.00M, Peak 65.99M) | Time:00:00.23 | Mem:0.30M, Peak:0.30M | Scene, RenderLayer | Updating Scene BVH | Packing BVH triangles and strands
+Fra:1 Mem:65.34M (0.00M, Peak 65.99M) | Time:00:00.24 | Mem:0.30M, Peak:0.30M | Scene, RenderLayer | Updating Scene BVH | Packing BVH nodes
+Fra:1 Mem:63.90M (0.00M, Peak 66.06M) | Time:00:00.24 | Mem:0.30M, Peak:0.30M | Scene, RenderLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:64.08M (0.00M, Peak 66.06M) | Time:00:00.24 | Mem:4.08M, Peak:4.08M | Scene, RenderLayer | Updating Mesh | Computing normals
+Fra:1 Mem:65.71M (0.00M, Peak 66.06M) | Time:00:00.24 | Mem:4.08M, Peak:4.08M | Scene, RenderLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:65.53M (0.00M, Peak 66.06M) | Time:00:00.24 | Mem:5.71M, Peak:5.71M | Scene, RenderLayer | Updating Objects Flags
+Fra:1 Mem:65.53M (0.00M, Peak 66.06M) | Time:00:00.24 | Mem:5.71M, Peak:5.71M | Scene, RenderLayer | Updating Images
+Fra:1 Mem:65.53M (0.00M, Peak 66.06M) | Time:00:00.24 | Mem:5.71M, Peak:5.71M | Scene, RenderLayer | Updating Camera Volume
+Fra:1 Mem:65.53M (0.00M, Peak 66.06M) | Time:00:00.24 | Mem:5.71M, Peak:5.71M | Scene, RenderLayer | Updating Hair Systems
+Fra:1 Mem:65.53M (0.00M, Peak 66.06M) | Time:00:00.24 | Mem:5.71M, Peak:5.71M | Scene, RenderLayer | Updating Hair settings | Copying Hair settings to device
+Fra:1 Mem:65.53M (0.00M, Peak 66.06M) | Time:00:00.24 | Mem:5.71M, Peak:5.71M | Scene, RenderLayer | Updating Lookup Tables
+Fra:1 Mem:65.53M (0.00M, Peak 66.06M) | Time:00:00.24 | Mem:5.96M, Peak:5.96M | Scene, RenderLayer | Updating Lights
+Fra:1 Mem:65.53M (0.00M, Peak 66.06M) | Time:00:00.24 | Mem:5.96M, Peak:5.96M | Scene, RenderLayer | Updating Lights | Computing distribution
+Fra:1 Mem:65.53M (0.00M, Peak 66.06M) | Time:00:00.24 | Mem:5.96M, Peak:5.96M | Scene, RenderLayer | Updating Particle Systems
+Fra:1 Mem:65.53M (0.00M, Peak 66.06M) | Time:00:00.24 | Mem:5.96M, Peak:5.96M | Scene, RenderLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:65.53M (0.00M, Peak 66.06M) | Time:00:00.24 | Mem:5.96M, Peak:5.96M | Scene, RenderLayer | Updating Integrator
+Fra:1 Mem:65.57M (0.00M, Peak 66.06M) | Time:00:00.24 | Mem:6.00M, Peak:6.00M | Scene, RenderLayer | Updating Film
+Fra:1 Mem:65.57M (0.00M, Peak 66.06M) | Time:00:00.25 | Mem:6.00M, Peak:6.00M | Scene, RenderLayer | Updating Lookup Tables
+Fra:1 Mem:65.57M (0.00M, Peak 66.06M) | Time:00:00.25 | Mem:6.00M, Peak:6.00M | Scene, RenderLayer | Updating Baking
+Fra:1 Mem:65.57M (0.00M, Peak 66.06M) | Time:00:00.25 | Mem:6.00M, Peak:6.00M | Scene, RenderLayer | Updating Device | Writing constant memory
+Fra:1 Mem:65.57M (0.00M, Peak 66.06M) | Time:00:00.25 | Mem:6.00M, Peak:6.00M | Scene, RenderLayer | Path Tracing Tile 0/40, Sample 0/512
+Fra:1 Mem:67.82M (0.00M, Peak 69.07M) | Time:00:00.25 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 1/40, Sample 0/512
+Fra:1 Mem:65.57M (0.00M, Peak 70.07M) | Time:00:00.85 | Remaining:00:21.93 | Mem:6.00M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 1/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:00.85 | Remaining:00:22.05 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 2/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:01.25 | Remaining:00:21.78 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 2/40, Sample 333/512
+Fra:1 Mem:65.57M (0.00M, Peak 70.07M) | Time:00:01.47 | Remaining:00:21.67 | Mem:6.00M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 2/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:01.47 | Remaining:00:21.73 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 3/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:02.25 | Remaining:00:23.13 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 3/40, Sample 507/512
+Fra:1 Mem:65.57M (0.00M, Peak 70.07M) | Time:00:02.26 | Remaining:00:23.16 | Mem:6.00M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 3/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:02.26 | Remaining:00:23.20 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 4/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:03.01 | Remaining:00:23.18 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 5/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:03.25 | Remaining:00:23.07 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 5/40, Sample 164/512
+Fra:1 Mem:65.57M (0.00M, Peak 70.07M) | Time:00:03.75 | Remaining:00:22.78 | Mem:6.00M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 5/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:03.75 | Remaining:00:22.80 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 6/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:04.25 | Remaining:00:22.01 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 6/40, Sample 395/512
+Fra:1 Mem:65.57M (0.00M, Peak 70.07M) | Time:00:04.40 | Remaining:00:21.82 | Mem:6.00M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 6/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:04.40 | Remaining:00:21.83 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 7/40, Sample 512/512
+Fra:1 Mem:66.70M (0.00M, Peak 70.07M) | Time:00:04.97 | Remaining:00:20.59 | Mem:7.13M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 8/40, Sample 512/512
+Fra:1 Mem:66.70M (0.00M, Peak 70.07M) | Time:00:05.25 | Remaining:00:20.54 | Mem:7.13M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 8/40, Sample 353/512
+Fra:1 Mem:65.57M (0.00M, Peak 70.07M) | Time:00:05.38 | Remaining:00:20.52 | Mem:6.00M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 8/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:05.38 | Remaining:00:20.53 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 9/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:05.96 | Remaining:00:19.48 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 10/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:06.25 | Remaining:00:19.05 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 10/40, Sample 248/512
+Fra:1 Mem:65.57M (0.00M, Peak 70.07M) | Time:00:06.57 | Remaining:00:18.64 | Mem:6.00M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 10/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:06.58 | Remaining:00:18.66 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 11/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:07.25 | Remaining:00:18.03 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 11/40, Sample 508/512
+Fra:1 Mem:65.57M (0.00M, Peak 70.07M) | Time:00:07.26 | Remaining:00:18.03 | Mem:6.00M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 11/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:07.26 | Remaining:00:18.03 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 12/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:07.81 | Remaining:00:17.11 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 13/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:08.25 | Remaining:00:16.59 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 13/40, Sample 360/512
+Fra:1 Mem:65.57M (0.00M, Peak 70.07M) | Time:00:08.44 | Remaining:00:16.38 | Mem:6.00M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 13/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:08.44 | Remaining:00:16.39 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 14/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:09.08 | Remaining:00:15.71 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 15/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:09.25 | Remaining:00:15.48 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 15/40, Sample 149/512
+Fra:1 Mem:65.57M (0.00M, Peak 70.07M) | Time:00:09.66 | Remaining:00:14.93 | Mem:6.00M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 15/40, Sample 512/512
+Fra:1 Mem:66.70M (0.00M, Peak 70.07M) | Time:00:09.66 | Remaining:00:14.93 | Mem:7.13M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 16/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:10.09 | Remaining:00:14.75 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 17/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:10.25 | Remaining:00:14.65 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 17/40, Sample 112/512
+Fra:1 Mem:65.57M (0.00M, Peak 70.07M) | Time:00:10.84 | Remaining:00:14.24 | Mem:6.00M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 17/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:10.85 | Remaining:00:14.24 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 18/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:11.25 | Remaining:00:14.02 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 18/40, Sample 250/512
+Fra:1 Mem:65.57M (0.00M, Peak 70.07M) | Time:00:11.68 | Remaining:00:13.78 | Mem:6.00M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 18/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:11.68 | Remaining:00:13.79 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 19/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:12.25 | Remaining:00:13.39 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 19/40, Sample 370/512
+Fra:1 Mem:65.57M (0.00M, Peak 70.07M) | Time:00:12.47 | Remaining:00:13.24 | Mem:6.00M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 19/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:12.48 | Remaining:00:13.25 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 20/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:13.12 | Remaining:00:12.53 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 21/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:13.25 | Remaining:00:12.45 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 21/40, Sample 81/512
+Fra:1 Mem:65.57M (0.00M, Peak 70.07M) | Time:00:13.99 | Remaining:00:12.02 | Mem:6.00M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 21/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:13.99 | Remaining:00:12.03 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 22/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:14.26 | Remaining:00:11.93 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 22/40, Sample 127/512
+Fra:1 Mem:65.57M (0.00M, Peak 70.07M) | Time:00:15.05 | Remaining:00:11.62 | Mem:6.00M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 22/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:15.05 | Remaining:00:11.63 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 23/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:15.26 | Remaining:00:11.39 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 23/40, Sample 163/512
+Fra:1 Mem:65.57M (0.00M, Peak 70.07M) | Time:00:15.70 | Remaining:00:10.88 | Mem:6.00M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 23/40, Sample 512/512
+Fra:1 Mem:66.70M (0.00M, Peak 70.07M) | Time:00:15.70 | Remaining:00:10.89 | Mem:7.13M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 24/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:16.15 | Remaining:00:10.60 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 25/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:16.26 | Remaining:00:10.47 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 25/40, Sample 85/512
+Fra:1 Mem:65.57M (0.00M, Peak 70.07M) | Time:00:16.79 | Remaining:00:09.85 | Mem:6.00M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 25/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:16.79 | Remaining:00:09.85 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 26/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:17.26 | Remaining:00:09.44 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 26/40, Sample 315/512
+Fra:1 Mem:65.57M (0.00M, Peak 70.07M) | Time:00:17.55 | Remaining:00:09.18 | Mem:6.00M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 26/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:17.55 | Remaining:00:09.18 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 27/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:18.24 | Remaining:00:08.46 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 28/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:18.26 | Remaining:00:08.45 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 28/40, Sample 11/512
+Fra:1 Mem:65.57M (0.00M, Peak 70.07M) | Time:00:18.85 | Remaining:00:07.72 | Mem:6.00M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 28/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:18.86 | Remaining:00:07.72 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 29/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:19.26 | Remaining:00:07.36 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 29/40, Sample 270/512
+Fra:1 Mem:65.57M (0.00M, Peak 70.07M) | Time:00:19.62 | Remaining:00:07.04 | Mem:6.00M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 29/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:19.63 | Remaining:00:07.04 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 30/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:20.26 | Remaining:00:06.39 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 30/40, Sample 470/512
+Fra:1 Mem:65.57M (0.00M, Peak 70.07M) | Time:00:20.32 | Remaining:00:06.33 | Mem:6.00M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 30/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:20.32 | Remaining:00:06.33 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 31/40, Sample 512/512
+Fra:1 Mem:66.70M (0.00M, Peak 70.07M) | Time:00:20.90 | Remaining:00:05.60 | Mem:7.13M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 32/40, Sample 512/512
+Fra:1 Mem:66.70M (0.00M, Peak 70.07M) | Time:00:21.26 | Remaining:00:05.32 | Mem:7.13M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 32/40, Sample 434/512
+Fra:1 Mem:65.57M (0.00M, Peak 70.07M) | Time:00:21.33 | Remaining:00:05.27 | Mem:6.00M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 32/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:21.33 | Remaining:00:05.27 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 33/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:21.96 | Remaining:00:04.55 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 34/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:22.26 | Remaining:00:04.19 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 34/40, Sample 257/512
+Fra:1 Mem:65.57M (0.00M, Peak 70.07M) | Time:00:22.57 | Remaining:00:03.83 | Mem:6.00M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 34/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:22.57 | Remaining:00:03.83 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 35/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:23.17 | Remaining:00:03.12 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 36/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:23.26 | Remaining:00:03.02 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 36/40, Sample 72/512
+Fra:1 Mem:65.57M (0.00M, Peak 70.07M) | Time:00:23.80 | Remaining:00:02.42 | Mem:6.00M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 36/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:23.80 | Remaining:00:02.42 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 37/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:24.26 | Remaining:00:01.93 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 37/40, Sample 363/512
+Fra:1 Mem:65.57M (0.00M, Peak 70.07M) | Time:00:24.46 | Remaining:00:01.72 | Mem:6.00M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 37/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:24.46 | Remaining:00:01.72 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 38/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:25.10 | Remaining:00:01.03 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 39/40, Sample 512/512
+Fra:1 Mem:67.82M (0.00M, Peak 70.07M) | Time:00:25.26 | Remaining:00:00.84 | Mem:8.25M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 39/40, Sample 138/512
+Fra:1 Mem:65.57M (0.00M, Peak 70.07M) | Time:00:25.71 | Remaining:00:00.34 | Mem:6.00M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 39/40, Sample 512/512
+Fra:1 Mem:66.70M (0.00M, Peak 70.07M) | Time:00:25.71 | Remaining:00:00.34 | Mem:7.13M, Peak:8.25M | Scene, RenderLayer | Path Tracing Tile 40/40, Sample 512/512
+Fra:1 Mem:65.57M (0.00M, Peak 70.07M) | Time:00:26.16 | Mem:6.00M, Peak:8.25M | Scene, RenderLayer | Finished
+Fra:1 Mem:56.60M (0.00M, Peak 70.07M) | Time:00:26.20 | Sce: Scene Ve:0 Fa:0 La:0
+Saved: '../output/images/CLEVR_new_002071.png'
+ Time: 00:26.57 (Saving: 00:00.37)
+
+read blend: data/base_scene.blend
+convertViewVec: called in an invalid context
+convertViewVec: called in an invalid context
+Fra:1 Mem:57.66M (0.00M, Peak 57.66M) | Time:00:00.00 | Preparing Scene data
+Fra:1 Mem:61.61M (0.00M, Peak 62.59M) | Time:00:00.02 | Preparing Scene data
+Fra:1 Mem:61.61M (0.00M, Peak 62.59M) | Time:00:00.02 | Creating Shadowbuffers
+Fra:1 Mem:61.61M (0.00M, Peak 62.59M) | Time:00:00.02 | Raytree.. preparing
+Fra:1 Mem:65.88M (0.00M, Peak 65.88M) | Time:00:00.02 | Raytree.. building
+Fra:1 Mem:65.66M (0.00M, Peak 72.32M) | Time:00:00.12 | Raytree finished
+Fra:1 Mem:65.66M (0.00M, Peak 72.32M) | Time:00:00.12 | Creating Environment maps
+Fra:1 Mem:65.66M (0.00M, Peak 72.32M) | Time:00:00.12 | Caching Point Densities
+Fra:1 Mem:65.66M (0.00M, Peak 72.32M) | Time:00:00.12 | Sce: Scene Ve:30724 Fa:31105 La:1
+Fra:1 Mem:65.66M (0.00M, Peak 72.32M) | Time:00:00.12 | Loading voxel datasets
+Fra:1 Mem:65.66M (0.00M, Peak 72.32M) | Time:00:00.12 | Sce: Scene Ve:30724 Fa:31105 La:1
+Fra:1 Mem:65.66M (0.00M, Peak 72.32M) | Time:00:00.12 | Sce: Scene Ve:30724 Fa:31105 La:1
+Fra:1 Mem:65.66M (0.00M, Peak 72.32M) | Time:00:00.12 | Volume preprocessing
+Fra:1 Mem:65.66M (0.00M, Peak 72.32M) | Time:00:00.12 | Sce: Scene Ve:30724 Fa:31105 La:1
+Fra:1 Mem:65.66M (0.00M, Peak 72.32M) | Time:00:00.12 | Sce: Scene Ve:30724 Fa:31105 La:1
+Fra:1 Mem:136.58M (0.00M, Peak 140.72M) | Time:00:00.17 | Scene, Part 40-40
+Fra:1 Mem:135.96M (0.00M, Peak 140.72M) | Time:00:00.17 | Scene, Part 39-40
+Fra:1 Mem:135.33M (0.00M, Peak 140.72M) | Time:00:00.17 | Scene, Part 35-40
+Fra:1 Mem:134.70M (0.00M, Peak 140.72M) | Time:00:00.17 | Scene, Part 3-40
+Fra:1 Mem:132.70M (0.00M, Peak 140.72M) | Time:00:00.17 | Scene, Part 36-40
+Fra:1 Mem:132.08M (0.00M, Peak 140.72M) | Time:00:00.17 | Scene, Part 8-40
+Fra:1 Mem:130.08M (0.00M, Peak 140.72M) | Time:00:00.17 | Scene, Part 34-40
+Fra:1 Mem:129.45M (0.00M, Peak 140.72M) | Time:00:00.17 | Scene, Part 25-40
+Fra:1 Mem:125.20M (0.00M, Peak 140.72M) | Time:00:00.17 | Scene, Part 7-40
+Fra:1 Mem:123.20M (0.00M, Peak 140.72M) | Time:00:00.17 | Scene, Part 2-40
+Fra:1 Mem:121.95M (0.00M, Peak 140.72M) | Time:00:00.17 | Scene, Part 6-40
+Fra:1 Mem:118.70M (0.00M, Peak 140.72M) | Time:00:00.17 | Scene, Part 30-40
+Fra:1 Mem:117.20M (0.00M, Peak 140.72M) | Time:00:00.17 | Scene, Part 5-40
+Fra:1 Mem:115.95M (0.00M, Peak 140.72M) | Time:00:00.17 | Scene, Part 15-40
+Fra:1 Mem:113.19M (0.00M, Peak 140.72M) | Time:00:00.17 | Scene, Part 33-40
+Fra:1 Mem:110.44M (0.00M, Peak 140.72M) | Time:00:00.17 | Scene, Part 17-40
+Fra:1 Mem:109.19M (0.00M, Peak 140.72M) | Time:00:00.17 | Scene, Part 31-40
+Fra:1 Mem:107.69M (0.00M, Peak 140.72M) | Time:00:00.17 | Scene, Part 11-40
+Fra:1 Mem:105.19M (0.00M, Peak 140.72M) | Time:00:00.17 | Scene, Part 37-40
+Fra:1 Mem:103.94M (0.00M, Peak 140.72M) | Time:00:00.17 | Scene, Part 24-40
+Fra:1 Mem:102.69M (0.00M, Peak 140.72M) | Time:00:00.17 | Scene, Part 26-40
+Fra:1 Mem:101.44M (0.00M, Peak 140.72M) | Time:00:00.17 | Scene, Part 4-40
+Fra:1 Mem:95.69M (0.00M, Peak 140.72M) | Time:00:00.17 | Scene, Part 22-40
+Fra:1 Mem:92.94M (0.00M, Peak 140.72M) | Time:00:00.18 | Scene, Part 20-40
+Fra:1 Mem:88.69M (0.00M, Peak 140.72M) | Time:00:00.18 | Scene, Part 19-40
+Fra:1 Mem:86.68M (0.00M, Peak 140.72M) | Time:00:00.18 | Scene, Part 21-40
+Fra:1 Mem:85.18M (0.00M, Peak 140.72M) | Time:00:00.18 | Scene, Part 32-40
+Fra:1 Mem:82.68M (0.00M, Peak 140.72M) | Time:00:00.18 | Scene, Part 12-40
+Fra:1 Mem:81.43M (0.00M, Peak 140.72M) | Time:00:00.18 | Scene, Part 13-40
+Fra:1 Mem:80.18M (0.00M, Peak 140.72M) | Time:00:00.18 | Scene, Part 10-40
+Fra:1 Mem:78.93M (0.00M, Peak 140.72M) | Time:00:00.18 | Scene, Part 14-40
+Fra:1 Mem:77.68M (0.00M, Peak 140.72M) | Time:00:00.18 | Scene, Part 16-40
+Fra:1 Mem:76.43M (0.00M, Peak 140.72M) | Time:00:00.18 | Scene, Part 23-40
+Fra:1 Mem:75.18M (0.00M, Peak 140.72M) | Time:00:00.18 | Scene, Part 18-40
+Fra:1 Mem:73.93M (0.00M, Peak 140.72M) | Time:00:00.18 | Scene, Part 27-40
+Fra:1 Mem:72.68M (0.00M, Peak 140.72M) | Time:00:00.18 | Scene, Part 28-40
+Fra:1 Mem:70.67M (0.00M, Peak 140.72M) | Time:00:00.18 | Scene, Part 38-40
+Fra:1 Mem:69.42M (0.00M, Peak 140.72M) | Time:00:00.18 | Scene, Part 29-40
+Fra:1 Mem:68.17M (0.00M, Peak 140.72M) | Time:00:00.18 | Scene, Part 9-40
+Fra:1 Mem:66.92M (0.00M, Peak 140.72M) | Time:00:00.18 | Scene, Part 1-40
+Fra:1 Mem:57.61M (0.00M, Peak 140.72M) | Time:00:00.18 | Sce: Scene Ve:30724 Fa:31105 La:1
+Saved: '/tmp/tmpx552af7j.png'
+ Time: 00:00.33 (Saving: 00:00.14)
+
+Fra:1 Mem:57.64M (0.00M, Peak 67.03M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Area
+Fra:1 Mem:57.64M (0.00M, Peak 67.03M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Ground
+Fra:1 Mem:57.71M (0.00M, Peak 67.03M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Empty
+Fra:1 Mem:57.71M (0.00M, Peak 67.03M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Lamp_Back
+Fra:1 Mem:57.71M (0.00M, Peak 67.03M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Lamp_Fill
+Fra:1 Mem:57.71M (0.00M, Peak 67.03M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Lamp_Key
+Fra:1 Mem:57.71M (0.00M, Peak 67.03M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Camera
+Fra:1 Mem:57.71M (0.00M, Peak 67.03M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Sphere_0
+Fra:1 Mem:59.22M (0.00M, Peak 67.03M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Sphere_1
+Fra:1 Mem:60.73M (0.00M, Peak 67.03M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Initializing
+Fra:1 Mem:60.73M (0.00M, Peak 67.03M) | Time:00:00.12 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:60.73M (0.00M, Peak 67.03M) | Time:00:00.19 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Waiting for render to start
+Fra:1 Mem:60.73M (0.00M, Peak 67.03M) | Time:00:00.19 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Scene
+Fra:1 Mem:60.73M (0.00M, Peak 67.03M) | Time:00:00.19 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Shaders
+Fra:1 Mem:60.98M (0.00M, Peak 67.03M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Background
+Fra:1 Mem:60.98M (0.00M, Peak 67.03M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Camera
+Fra:1 Mem:60.98M (0.00M, Peak 67.03M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Meshes Flags
+Fra:1 Mem:60.98M (0.00M, Peak 67.03M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Objects
+Fra:1 Mem:60.98M (0.00M, Peak 67.03M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:60.98M (0.00M, Peak 67.03M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:60.98M (0.00M, Peak 67.03M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Meshes
+Fra:1 Mem:61.94M (0.00M, Peak 67.03M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:62.41M (0.00M, Peak 67.03M) | Time:00:00.20 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:62.41M (0.00M, Peak 67.03M) | Time:00:00.20 | Mem:0.47M, Peak:0.47M | Scene, RenderLayer | Updating Scene BVH | Building
+Fra:1 Mem:62.41M (0.00M, Peak 67.03M) | Time:00:00.20 | Mem:0.47M, Peak:0.47M | Scene, RenderLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:66.01M (0.00M, Peak 67.03M) | Time:00:00.25 | Mem:0.47M, Peak:0.47M | Scene, RenderLayer | Updating Scene BVH | Packing BVH triangles and strands
+Fra:1 Mem:69.37M (0.00M, Peak 69.37M) | Time:00:00.26 | Mem:0.47M, Peak:0.47M | Scene, RenderLayer | Updating Scene BVH | Packing BVH nodes
+Fra:1 Mem:67.44M (0.00M, Peak 70.32M) | Time:00:00.26 | Mem:0.47M, Peak:0.47M | Scene, RenderLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:67.68M (0.00M, Peak 70.32M) | Time:00:00.27 | Mem:5.50M, Peak:5.50M | Scene, RenderLayer | Updating Mesh | Computing normals
+Fra:1 Mem:69.84M (0.00M, Peak 70.32M) | Time:00:00.27 | Mem:5.50M, Peak:5.50M | Scene, RenderLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:69.60M (0.00M, Peak 70.32M) | Time:00:00.27 | Mem:7.67M, Peak:7.67M | Scene, RenderLayer | Updating Objects Flags
+Fra:1 Mem:69.60M (0.00M, Peak 70.32M) | Time:00:00.27 | Mem:7.67M, Peak:7.67M | Scene, RenderLayer | Updating Images
+Fra:1 Mem:69.60M (0.00M, Peak 70.32M) | Time:00:00.27 | Mem:7.67M, Peak:7.67M | Scene, RenderLayer | Updating Camera Volume
+Fra:1 Mem:69.60M (0.00M, Peak 70.32M) | Time:00:00.27 | Mem:7.67M, Peak:7.67M | Scene, RenderLayer | Updating Hair Systems
+Fra:1 Mem:69.60M (0.00M, Peak 70.32M) | Time:00:00.27 | Mem:7.67M, Peak:7.67M | Scene, RenderLayer | Updating Hair settings | Copying Hair settings to device
+Fra:1 Mem:69.60M (0.00M, Peak 70.32M) | Time:00:00.27 | Mem:7.67M, Peak:7.67M | Scene, RenderLayer | Updating Lookup Tables
+Fra:1 Mem:69.60M (0.00M, Peak 70.32M) | Time:00:00.27 | Mem:7.92M, Peak:7.92M | Scene, RenderLayer | Updating Lights
+Fra:1 Mem:69.61M (0.00M, Peak 70.32M) | Time:00:00.27 | Mem:7.92M, Peak:7.92M | Scene, RenderLayer | Updating Lights | Computing distribution
+Fra:1 Mem:69.61M (0.00M, Peak 70.32M) | Time:00:00.27 | Mem:7.92M, Peak:7.92M | Scene, RenderLayer | Updating Particle Systems
+Fra:1 Mem:69.61M (0.00M, Peak 70.32M) | Time:00:00.27 | Mem:7.92M, Peak:7.92M | Scene, RenderLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:69.61M (0.00M, Peak 70.32M) | Time:00:00.27 | Mem:7.92M, Peak:7.92M | Scene, RenderLayer | Updating Integrator
+Fra:1 Mem:69.65M (0.00M, Peak 70.32M) | Time:00:00.27 | Mem:7.96M, Peak:7.96M | Scene, RenderLayer | Updating Film
+Fra:1 Mem:69.65M (0.00M, Peak 70.32M) | Time:00:00.27 | Mem:7.96M, Peak:7.96M | Scene, RenderLayer | Updating Lookup Tables
+Fra:1 Mem:69.65M (0.00M, Peak 70.32M) | Time:00:00.27 | Mem:7.96M, Peak:7.96M | Scene, RenderLayer | Updating Baking
+Fra:1 Mem:69.65M (0.00M, Peak 70.32M) | Time:00:00.27 | Mem:7.96M, Peak:7.96M | Scene, RenderLayer | Updating Device | Writing constant memory
+Fra:1 Mem:69.65M (0.00M, Peak 70.32M) | Time:00:00.27 | Mem:7.96M, Peak:7.96M | Scene, RenderLayer | Path Tracing Tile 0/40, Sample 0/512
+Fra:1 Mem:71.90M (0.00M, Peak 73.15M) | Time:00:00.27 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 1/40, Sample 0/512
+Fra:1 Mem:69.65M (0.00M, Peak 74.15M) | Time:00:00.81 | Remaining:00:19.69 | Mem:7.96M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 1/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:00.81 | Remaining:00:19.80 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 2/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:01.27 | Remaining:00:18.46 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 2/40, Sample 476/512
+Fra:1 Mem:69.65M (0.00M, Peak 74.15M) | Time:00:01.31 | Remaining:00:18.45 | Mem:7.96M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 2/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:01.31 | Remaining:00:18.50 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 3/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:01.81 | Remaining:00:17.76 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 4/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:02.27 | Remaining:00:17.13 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 4/40, Sample 473/512
+Fra:1 Mem:69.65M (0.00M, Peak 74.15M) | Time:00:02.31 | Remaining:00:17.11 | Mem:7.96M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 4/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:02.32 | Remaining:00:17.13 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 5/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:02.81 | Remaining:00:16.52 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 6/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:03.27 | Remaining:00:15.91 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 6/40, Sample 487/512
+Fra:1 Mem:69.65M (0.00M, Peak 74.15M) | Time:00:03.30 | Remaining:00:15.90 | Mem:7.96M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 6/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:03.30 | Remaining:00:15.92 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 7/40, Sample 512/512
+Fra:1 Mem:70.77M (0.00M, Peak 74.15M) | Time:00:03.78 | Remaining:00:15.30 | Mem:9.09M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 8/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:04.16 | Remaining:00:15.54 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 9/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:04.27 | Remaining:00:15.44 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 9/40, Sample 112/512
+Fra:1 Mem:69.65M (0.00M, Peak 74.15M) | Time:00:04.69 | Remaining:00:15.08 | Mem:7.96M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 9/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:04.70 | Remaining:00:15.11 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 10/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:05.26 | Remaining:00:14.70 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 11/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:05.27 | Remaining:00:14.71 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 11/40, Sample 8/512
+Fra:1 Mem:69.65M (0.00M, Peak 74.15M) | Time:00:06.17 | Remaining:00:15.17 | Mem:7.96M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 11/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:06.18 | Remaining:00:15.18 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 12/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:06.27 | Remaining:00:15.14 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 12/40, Sample 76/512
+Fra:1 Mem:69.65M (0.00M, Peak 74.15M) | Time:00:06.83 | Remaining:00:14.84 | Mem:7.96M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 12/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:06.84 | Remaining:00:14.84 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 13/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:07.27 | Remaining:00:14.36 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 13/40, Sample 406/512
+Fra:1 Mem:69.65M (0.00M, Peak 74.15M) | Time:00:07.39 | Remaining:00:14.24 | Mem:7.96M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 13/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:07.39 | Remaining:00:14.24 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 14/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:07.93 | Remaining:00:13.61 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 15/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:08.27 | Remaining:00:13.18 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 15/40, Sample 341/512
+Fra:1 Mem:69.65M (0.00M, Peak 74.15M) | Time:00:08.45 | Remaining:00:12.98 | Mem:7.96M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 15/40, Sample 512/512
+Fra:1 Mem:70.77M (0.00M, Peak 74.15M) | Time:00:08.46 | Remaining:00:12.98 | Mem:9.09M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 16/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:08.86 | Remaining:00:12.88 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 17/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:09.28 | Remaining:00:12.41 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 17/40, Sample 394/512
+Fra:1 Mem:69.65M (0.00M, Peak 74.15M) | Time:00:09.40 | Remaining:00:12.27 | Mem:7.96M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 17/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:09.41 | Remaining:00:12.27 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 18/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:09.99 | Remaining:00:11.71 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 19/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:10.28 | Remaining:00:11.70 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 19/40, Sample 147/512
+Fra:1 Mem:69.65M (0.00M, Peak 74.15M) | Time:00:11.00 | Remaining:00:11.62 | Mem:7.96M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 19/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:11.00 | Remaining:00:11.62 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 20/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:11.28 | Remaining:00:11.58 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 20/40, Sample 139/512
+Fra:1 Mem:69.65M (0.00M, Peak 74.15M) | Time:00:12.03 | Remaining:00:11.45 | Mem:7.96M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 20/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:12.03 | Remaining:00:11.45 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 21/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:12.28 | Remaining:00:11.35 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 21/40, Sample 141/512
+Fra:1 Mem:69.65M (0.00M, Peak 74.15M) | Time:00:12.92 | Remaining:00:11.07 | Mem:7.96M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 21/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:12.92 | Remaining:00:11.07 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 22/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:13.28 | Remaining:00:10.64 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 22/40, Sample 319/512
+Fra:1 Mem:69.65M (0.00M, Peak 74.15M) | Time:00:13.50 | Remaining:00:10.39 | Mem:7.96M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 22/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:13.50 | Remaining:00:10.39 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 23/40, Sample 512/512
+Fra:1 Mem:70.77M (0.00M, Peak 74.15M) | Time:00:14.06 | Remaining:00:09.71 | Mem:9.09M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 24/40, Sample 512/512
+Fra:1 Mem:70.77M (0.00M, Peak 74.15M) | Time:00:14.28 | Remaining:00:09.57 | Mem:9.09M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 24/40, Sample 278/512
+Fra:1 Mem:69.65M (0.00M, Peak 74.15M) | Time:00:14.47 | Remaining:00:09.46 | Mem:7.96M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 24/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:14.47 | Remaining:00:09.46 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 25/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:15.04 | Remaining:00:08.80 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 26/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:15.28 | Remaining:00:08.51 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 26/40, Sample 219/512
+Fra:1 Mem:69.65M (0.00M, Peak 74.15M) | Time:00:15.60 | Remaining:00:08.13 | Mem:7.96M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 26/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:15.60 | Remaining:00:08.13 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 27/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:16.18 | Remaining:00:07.48 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 28/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:16.28 | Remaining:00:07.39 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 28/40, Sample 76/512
+Fra:1 Mem:69.65M (0.00M, Peak 74.15M) | Time:00:16.84 | Remaining:00:06.87 | Mem:7.96M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 28/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:16.85 | Remaining:00:06.88 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 29/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:17.28 | Remaining:00:06.46 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 29/40, Sample 346/512
+Fra:1 Mem:69.65M (0.00M, Peak 74.15M) | Time:00:17.49 | Remaining:00:06.26 | Mem:7.96M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 29/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:17.50 | Remaining:00:06.26 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 30/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:18.07 | Remaining:00:05.62 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 31/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:18.28 | Remaining:00:05.38 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 31/40, Sample 191/512
+Fra:1 Mem:69.65M (0.00M, Peak 74.15M) | Time:00:18.64 | Remaining:00:04.98 | Mem:7.96M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 31/40, Sample 512/512
+Fra:1 Mem:70.77M (0.00M, Peak 74.15M) | Time:00:18.64 | Remaining:00:04.98 | Mem:9.09M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 32/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:19.07 | Remaining:00:04.69 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 33/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:19.28 | Remaining:00:04.47 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 33/40, Sample 181/512
+Fra:1 Mem:69.65M (0.00M, Peak 74.15M) | Time:00:19.68 | Remaining:00:04.07 | Mem:7.96M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 33/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:19.68 | Remaining:00:04.07 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 34/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:20.29 | Remaining:00:03.44 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 35/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:20.29 | Remaining:00:03.43 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 35/40, Sample 1/512
+Fra:1 Mem:69.65M (0.00M, Peak 74.15M) | Time:00:20.87 | Remaining:00:02.80 | Mem:7.96M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 35/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:20.87 | Remaining:00:02.80 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 36/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:21.29 | Remaining:00:02.36 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 36/40, Sample 362/512
+Fra:1 Mem:69.65M (0.00M, Peak 74.15M) | Time:00:21.47 | Remaining:00:02.18 | Mem:7.96M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 36/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:21.47 | Remaining:00:02.18 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 37/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:22.09 | Remaining:00:01.55 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 38/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:22.29 | Remaining:00:01.36 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 38/40, Sample 163/512
+Fra:1 Mem:69.65M (0.00M, Peak 74.15M) | Time:00:22.72 | Remaining:00:00.93 | Mem:7.96M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 38/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:22.72 | Remaining:00:00.93 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 39/40, Sample 512/512
+Fra:1 Mem:71.90M (0.00M, Peak 74.15M) | Time:00:23.29 | Remaining:00:00.33 | Mem:10.21M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 39/40, Sample 491/512
+Fra:1 Mem:69.65M (0.00M, Peak 74.15M) | Time:00:23.32 | Remaining:00:00.31 | Mem:7.96M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 39/40, Sample 512/512
+Fra:1 Mem:70.77M (0.00M, Peak 74.15M) | Time:00:23.32 | Remaining:00:00.31 | Mem:9.09M, Peak:10.21M | Scene, RenderLayer | Path Tracing Tile 40/40, Sample 512/512
+Fra:1 Mem:69.65M (0.00M, Peak 74.15M) | Time:00:23.77 | Mem:7.96M, Peak:10.21M | Scene, RenderLayer | Finished
+Fra:1 Mem:57.66M (0.00M, Peak 74.15M) | Time:00:23.82 | Sce: Scene Ve:0 Fa:0 La:0
+Saved: '../output/images/CLEVR_new_002072.png'
+ Time: 00:24.16 (Saving: 00:00.33)
+
+read blend: data/base_scene.blend
+convertViewVec: called in an invalid context
+convertViewVec: called in an invalid context
+Fra:1 Mem:60.06M (0.00M, Peak 60.06M) | Time:00:00.00 | Preparing Scene data
+Fra:1 Mem:66.13M (0.00M, Peak 68.28M) | Time:00:00.01 | Preparing Scene data
+Fra:1 Mem:66.13M (0.00M, Peak 68.28M) | Time:00:00.01 | Creating Shadowbuffers
+Fra:1 Mem:66.13M (0.00M, Peak 68.28M) | Time:00:00.02 | Raytree.. preparing
+Fra:1 Mem:72.82M (0.00M, Peak 72.82M) | Time:00:00.02 | Raytree.. building
+Fra:1 Mem:72.47M (0.00M, Peak 82.92M) | Time:00:00.10 | Raytree finished
+Fra:1 Mem:72.47M (0.00M, Peak 82.92M) | Time:00:00.10 | Creating Environment maps
+Fra:1 Mem:72.47M (0.00M, Peak 82.92M) | Time:00:00.10 | Caching Point Densities
+Fra:1 Mem:72.47M (0.00M, Peak 82.92M) | Time:00:00.10 | Sce: Scene Ve:50692 Fa:48701 La:1
+Fra:1 Mem:72.47M (0.00M, Peak 82.92M) | Time:00:00.10 | Loading voxel datasets
+Fra:1 Mem:72.47M (0.00M, Peak 82.92M) | Time:00:00.10 | Sce: Scene Ve:50692 Fa:48701 La:1
+Fra:1 Mem:72.47M (0.00M, Peak 82.92M) | Time:00:00.10 | Sce: Scene Ve:50692 Fa:48701 La:1
+Fra:1 Mem:72.47M (0.00M, Peak 82.92M) | Time:00:00.10 | Volume preprocessing
+Fra:1 Mem:72.47M (0.00M, Peak 82.92M) | Time:00:00.10 | Sce: Scene Ve:50692 Fa:48701 La:1
+Fra:1 Mem:72.47M (0.00M, Peak 82.92M) | Time:00:00.10 | Sce: Scene Ve:50692 Fa:48701 La:1
+Fra:1 Mem:143.02M (0.00M, Peak 146.78M) | Time:00:00.13 | Scene, Part 10-40
+Fra:1 Mem:141.77M (0.00M, Peak 146.78M) | Time:00:00.13 | Scene, Part 16-40
+Fra:1 Mem:140.15M (0.00M, Peak 146.78M) | Time:00:00.13 | Scene, Part 15-40
+Fra:1 Mem:138.90M (0.00M, Peak 146.78M) | Time:00:00.13 | Scene, Part 11-40
+Fra:1 Mem:137.27M (0.00M, Peak 146.78M) | Time:00:00.13 | Scene, Part 34-40
+Fra:1 Mem:136.64M (0.00M, Peak 146.78M) | Time:00:00.13 | Scene, Part 12-40
+Fra:1 Mem:134.27M (0.00M, Peak 146.78M) | Time:00:00.13 | Scene, Part 35-40
+Fra:1 Mem:133.64M (0.00M, Peak 146.78M) | Time:00:00.13 | Scene, Part 40-40
+Fra:1 Mem:133.02M (0.00M, Peak 146.78M) | Time:00:00.13 | Scene, Part 36-40
+Fra:1 Mem:131.64M (0.00M, Peak 146.78M) | Time:00:00.14 | Scene, Part 39-40
+Fra:1 Mem:131.01M (0.00M, Peak 146.78M) | Time:00:00.14 | Scene, Part 17-40
+Fra:1 Mem:128.26M (0.00M, Peak 146.78M) | Time:00:00.14 | Scene, Part 13-40
+Fra:1 Mem:127.01M (0.00M, Peak 146.78M) | Time:00:00.14 | Scene, Part 9-40
+Fra:1 Mem:124.26M (0.00M, Peak 146.78M) | Time:00:00.14 | Scene, Part 4-40
+Fra:1 Mem:123.01M (0.00M, Peak 146.78M) | Time:00:00.14 | Scene, Part 14-40
+Fra:1 Mem:118.51M (0.00M, Peak 146.78M) | Time:00:00.14 | Scene, Part 28-40
+Fra:1 Mem:114.76M (0.00M, Peak 146.78M) | Time:00:00.14 | Scene, Part 38-40
+Fra:1 Mem:113.26M (0.00M, Peak 146.78M) | Time:00:00.14 | Scene, Part 24-40
+Fra:1 Mem:108.26M (0.00M, Peak 146.78M) | Time:00:00.14 | Scene, Part 22-40
+Fra:1 Mem:107.01M (0.00M, Peak 146.78M) | Time:00:00.14 | Scene, Part 21-40
+Fra:1 Mem:105.76M (0.00M, Peak 146.78M) | Time:00:00.14 | Scene, Part 31-40
+Fra:1 Mem:104.50M (0.00M, Peak 146.78M) | Time:00:00.14 | Scene, Part 30-40
+Fra:1 Mem:103.25M (0.00M, Peak 146.78M) | Time:00:00.14 | Scene, Part 18-40
+Fra:1 Mem:99.75M (0.00M, Peak 146.78M) | Time:00:00.14 | Scene, Part 6-40
+Fra:1 Mem:96.25M (0.00M, Peak 146.78M) | Time:00:00.14 | Scene, Part 33-40
+Fra:1 Mem:95.00M (0.00M, Peak 146.78M) | Time:00:00.14 | Scene, Part 23-40
+Fra:1 Mem:93.00M (0.00M, Peak 146.78M) | Time:00:00.15 | Scene, Part 2-40
+Fra:1 Mem:91.75M (0.00M, Peak 146.78M) | Time:00:00.15 | Scene, Part 37-40
+Fra:1 Mem:90.50M (0.00M, Peak 146.78M) | Time:00:00.15 | Scene, Part 27-40
+Fra:1 Mem:89.25M (0.00M, Peak 146.78M) | Time:00:00.15 | Scene, Part 25-40
+Fra:1 Mem:87.25M (0.00M, Peak 146.78M) | Time:00:00.15 | Scene, Part 29-40
+Fra:1 Mem:86.00M (0.00M, Peak 146.78M) | Time:00:00.15 | Scene, Part 32-40
+Fra:1 Mem:84.74M (0.00M, Peak 146.78M) | Time:00:00.15 | Scene, Part 19-40
+Fra:1 Mem:83.49M (0.00M, Peak 146.78M) | Time:00:00.15 | Scene, Part 20-40
+Fra:1 Mem:82.24M (0.00M, Peak 146.78M) | Time:00:00.15 | Scene, Part 8-40
+Fra:1 Mem:80.99M (0.00M, Peak 146.78M) | Time:00:00.15 | Scene, Part 26-40
+Fra:1 Mem:79.74M (0.00M, Peak 146.78M) | Time:00:00.15 | Scene, Part 7-40
+Fra:1 Mem:77.74M (0.00M, Peak 146.78M) | Time:00:00.15 | Scene, Part 5-40
+Fra:1 Mem:75.74M (0.00M, Peak 146.78M) | Time:00:00.16 | Scene, Part 1-40
+Fra:1 Mem:73.74M (0.00M, Peak 146.78M) | Time:00:00.16 | Scene, Part 3-40
+Fra:1 Mem:60.00M (0.00M, Peak 146.78M) | Time:00:00.16 | Sce: Scene Ve:50692 Fa:48701 La:1
+Saved: '/tmp/tmp5lgxo57b.png'
+ Time: 00:00.29 (Saving: 00:00.12)
+
+Fra:1 Mem:60.04M (0.00M, Peak 69.42M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Area
+Fra:1 Mem:60.04M (0.00M, Peak 69.42M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Ground
+Fra:1 Mem:60.11M (0.00M, Peak 69.42M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Empty
+Fra:1 Mem:60.11M (0.00M, Peak 69.42M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Lamp_Back
+Fra:1 Mem:60.11M (0.00M, Peak 69.42M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Lamp_Fill
+Fra:1 Mem:60.11M (0.00M, Peak 69.42M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Lamp_Key
+Fra:1 Mem:60.11M (0.00M, Peak 69.42M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Camera
+Fra:1 Mem:60.11M (0.00M, Peak 69.42M) | Time:00:00.09 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | Sphere_0
+Fra:1 Mem:61.61M (0.00M, Peak 69.42M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Synchronizing object | SmoothCylinder_0
+Fra:1 Mem:64.41M (0.00M, Peak 69.42M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Initializing
+Fra:1 Mem:64.41M (0.00M, Peak 69.42M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:64.41M (0.00M, Peak 69.72M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Waiting for render to start
+Fra:1 Mem:64.41M (0.00M, Peak 69.72M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Scene
+Fra:1 Mem:64.41M (0.00M, Peak 69.72M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Shaders
+Fra:1 Mem:64.66M (0.00M, Peak 69.72M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Background
+Fra:1 Mem:64.66M (0.00M, Peak 69.72M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Camera
+Fra:1 Mem:64.66M (0.00M, Peak 69.72M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Meshes Flags
+Fra:1 Mem:64.66M (0.00M, Peak 69.72M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Objects
+Fra:1 Mem:64.66M (0.00M, Peak 69.72M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:64.66M (0.00M, Peak 69.72M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:64.66M (0.00M, Peak 69.72M) | Time:00:00.18 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Meshes
+Fra:1 Mem:66.16M (0.00M, Peak 69.72M) | Time:00:00.18 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:66.40M (0.00M, Peak 69.72M) | Time:00:00.18 | Mem:0.00M, Peak:0.00M | Scene, RenderLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:66.40M (0.00M, Peak 69.72M) | Time:00:00.18 | Mem:0.24M, Peak:0.24M | Scene, RenderLayer | Updating Scene BVH | Building
+Fra:1 Mem:66.40M (0.00M, Peak 69.72M) | Time:00:00.18 | Mem:0.24M, Peak:0.24M | Scene, RenderLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:72.02M (0.00M, Peak 72.02M) | Time:00:00.23 | Mem:0.24M, Peak:0.24M | Scene, RenderLayer | Updating Scene BVH | Packing BVH triangles and strands
+Fra:1 Mem:77.27M (0.00M, Peak 77.27M) | Time:00:00.24 | Mem:0.24M, Peak:0.24M | Scene, RenderLayer | Updating Scene BVH | Packing BVH nodes
+Fra:1 Mem:74.35M (0.00M, Peak 78.85M) | Time:00:00.24 | Mem:0.24M, Peak:0.24M | Scene, RenderLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:74.72M (0.00M, Peak 78.85M) | Time:00:00.24 | Mem:8.19M, Peak:8.19M | Scene, RenderLayer | Updating Mesh | Computing normals
+Fra:1 Mem:78.16M (0.00M, Peak 78.85M) | Time:00:00.25 | Mem:8.19M, Peak:8.19M | Scene, RenderLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:77.78M (0.00M, Peak 78.85M) | Time:00:00.25 | Mem:11.62M, Peak:11.62M | Scene, RenderLayer | Updating Objects Flags
+Fra:1 Mem:77.78M (0.00M, Peak 78.85M) | Time:00:00.25 | Mem:11.62M, Peak:11.62M | Scene, RenderLayer | Updating Images
+Fra:1 Mem:77.78M (0.00M, Peak 78.85M) | Time:00:00.25 | Mem:11.62M, Peak:11.62M | Scene, RenderLayer | Updating Camera Volume
+Fra:1 Mem:77.78M (0.00M, Peak 78.85M) | Time:00:00.25 | Mem:11.62M, Peak:11.62M | Scene, RenderLayer | Updating Hair Systems
+Fra:1 Mem:77.78M (0.00M, Peak 78.85M) | Time:00:00.25 | Mem:11.62M, Peak:11.62M | Scene, RenderLayer | Updating Hair settings | Copying Hair settings to device
+Fra:1 Mem:77.78M (0.00M, Peak 78.85M) | Time:00:00.25 | Mem:11.62M, Peak:11.62M | Scene, RenderLayer | Updating Lookup Tables
+Fra:1 Mem:77.78M (0.00M, Peak 78.85M) | Time:00:00.25 | Mem:11.87M, Peak:11.87M | Scene, RenderLayer | Updating Lights
+Fra:1 Mem:77.78M (0.00M, Peak 78.85M) | Time:00:00.25 | Mem:11.87M, Peak:11.87M | Scene, RenderLayer | Updating Lights | Computing distribution
+Fra:1 Mem:77.78M (0.00M, Peak 78.85M) | Time:00:00.25 | Mem:11.87M, Peak:11.87M | Scene, RenderLayer | Updating Particle Systems
+Fra:1 Mem:77.78M (0.00M, Peak 78.85M) | Time:00:00.25 | Mem:11.87M, Peak:11.87M | Scene, RenderLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:77.78M (0.00M, Peak 78.85M) | Time:00:00.25 | Mem:11.87M, Peak:11.87M | Scene, RenderLayer | Updating Integrator
+Fra:1 Mem:77.82M (0.00M, Peak 78.85M) | Time:00:00.25 | Mem:11.91M, Peak:11.91M | Scene, RenderLayer | Updating Film
+Fra:1 Mem:77.83M (0.00M, Peak 78.85M) | Time:00:00.25 | Mem:11.91M, Peak:11.91M | Scene, RenderLayer | Updating Lookup Tables
+Fra:1 Mem:77.83M (0.00M, Peak 78.85M) | Time:00:00.25 | Mem:11.92M, Peak:11.92M | Scene, RenderLayer | Updating Baking
+Fra:1 Mem:77.83M (0.00M, Peak 78.85M) | Time:00:00.25 | Mem:11.92M, Peak:11.92M | Scene, RenderLayer | Updating Device | Writing constant memory
+Fra:1 Mem:77.83M (0.00M, Peak 78.85M) | Time:00:00.25 | Mem:11.92M, Peak:11.92M | Scene, RenderLayer | Path Tracing Tile 0/40, Sample 0/512
+Fra:1 Mem:80.08M (0.00M, Peak 81.33M) | Time:00:00.25 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 1/40, Sample 0/512
+Fra:1 Mem:77.83M (0.00M, Peak 82.33M) | Time:00:00.80 | Remaining:00:20.11 | Mem:11.92M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 1/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:00.80 | Remaining:00:20.23 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 2/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:01.25 | Remaining:00:19.42 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 2/40, Sample 430/512
+Fra:1 Mem:77.83M (0.00M, Peak 82.33M) | Time:00:01.35 | Remaining:00:19.46 | Mem:11.92M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 2/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:01.35 | Remaining:00:19.52 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 3/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:01.94 | Remaining:00:19.46 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 4/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:02.25 | Remaining:00:19.83 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 4/40, Sample 225/512
+Fra:1 Mem:77.83M (0.00M, Peak 82.33M) | Time:00:02.65 | Remaining:00:20.12 | Mem:11.92M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 4/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:02.66 | Remaining:00:20.17 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 5/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:03.25 | Remaining:00:20.00 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 5/40, Sample 459/512
+Fra:1 Mem:77.83M (0.00M, Peak 82.33M) | Time:00:03.32 | Remaining:00:19.98 | Mem:11.92M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 5/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:03.33 | Remaining:00:20.00 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 6/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:03.86 | Remaining:00:18.96 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 7/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:04.25 | Remaining:00:18.12 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 7/40, Sample 401/512
+Fra:1 Mem:77.83M (0.00M, Peak 82.33M) | Time:00:04.37 | Remaining:00:17.94 | Mem:11.92M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 7/40, Sample 512/512
+Fra:1 Mem:78.95M (0.00M, Peak 82.33M) | Time:00:04.37 | Remaining:00:17.94 | Mem:13.04M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 8/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:04.75 | Remaining:00:18.01 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 9/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:05.25 | Remaining:00:17.17 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 9/40, Sample 493/512
+Fra:1 Mem:77.83M (0.00M, Peak 82.33M) | Time:00:05.27 | Remaining:00:17.14 | Mem:11.92M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 9/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:05.28 | Remaining:00:17.15 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 10/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:05.83 | Remaining:00:16.45 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 11/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:06.25 | Remaining:00:16.14 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 11/40, Sample 340/512
+Fra:1 Mem:77.83M (0.00M, Peak 82.33M) | Time:00:06.47 | Remaining:00:15.99 | Mem:11.92M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 11/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:06.47 | Remaining:00:16.00 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 12/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:07.25 | Remaining:00:15.83 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 13/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:07.25 | Remaining:00:15.83 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 13/40, Sample 1/512
+Fra:1 Mem:77.83M (0.00M, Peak 82.33M) | Time:00:08.01 | Remaining:00:15.51 | Mem:11.92M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 13/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:08.01 | Remaining:00:15.52 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 14/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:08.25 | Remaining:00:15.19 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 14/40, Sample 224/512
+Fra:1 Mem:77.83M (0.00M, Peak 82.33M) | Time:00:08.57 | Remaining:00:14.79 | Mem:11.92M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 14/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:08.57 | Remaining:00:14.79 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 15/40, Sample 512/512
+Fra:1 Mem:78.95M (0.00M, Peak 82.33M) | Time:00:09.09 | Remaining:00:14.02 | Mem:13.04M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 16/40, Sample 512/512
+Fra:1 Mem:78.95M (0.00M, Peak 82.33M) | Time:00:09.25 | Remaining:00:13.94 | Mem:13.04M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 16/40, Sample 220/512
+Fra:1 Mem:77.83M (0.00M, Peak 82.33M) | Time:00:09.48 | Remaining:00:13.84 | Mem:11.92M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 16/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:09.48 | Remaining:00:13.84 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 17/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:10.03 | Remaining:00:13.13 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 18/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:10.25 | Remaining:00:12.82 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 18/40, Sample 222/512
+Fra:1 Mem:77.83M (0.00M, Peak 82.33M) | Time:00:10.56 | Remaining:00:12.43 | Mem:11.92M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 18/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:10.56 | Remaining:00:12.43 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 19/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:11.12 | Remaining:00:11.77 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 20/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:11.26 | Remaining:00:11.63 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 20/40, Sample 117/512
+Fra:1 Mem:77.83M (0.00M, Peak 82.33M) | Time:00:11.72 | Remaining:00:11.16 | Mem:11.92M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 20/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:11.72 | Remaining:00:11.16 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 21/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:12.26 | Remaining:00:10.65 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 21/40, Sample 443/512
+Fra:1 Mem:77.83M (0.00M, Peak 82.33M) | Time:00:12.34 | Remaining:00:10.58 | Mem:11.92M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 21/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:12.35 | Remaining:00:10.58 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 22/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:12.94 | Remaining:00:09.96 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 23/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:13.26 | Remaining:00:09.57 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 23/40, Sample 308/512
+Fra:1 Mem:77.83M (0.00M, Peak 82.33M) | Time:00:13.47 | Remaining:00:09.31 | Mem:11.92M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 23/40, Sample 512/512
+Fra:1 Mem:78.95M (0.00M, Peak 82.33M) | Time:00:13.47 | Remaining:00:09.31 | Mem:13.04M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 24/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:13.87 | Remaining:00:09.08 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 25/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:14.26 | Remaining:00:08.65 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 25/40, Sample 346/512
+Fra:1 Mem:77.83M (0.00M, Peak 82.33M) | Time:00:14.44 | Remaining:00:08.45 | Mem:11.92M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 25/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:14.44 | Remaining:00:08.45 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 26/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:15.02 | Remaining:00:07.84 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 27/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:15.26 | Remaining:00:07.57 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 27/40, Sample 218/512
+Fra:1 Mem:77.83M (0.00M, Peak 82.33M) | Time:00:15.57 | Remaining:00:07.21 | Mem:11.92M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 27/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:15.58 | Remaining:00:07.21 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 28/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:16.13 | Remaining:00:06.59 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 29/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:16.26 | Remaining:00:06.53 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 29/40, Sample 65/512
+Fra:1 Mem:77.83M (0.00M, Peak 82.33M) | Time:00:17.11 | Remaining:00:06.13 | Mem:11.92M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 29/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:17.13 | Remaining:00:06.13 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 30/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:17.26 | Remaining:00:06.06 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 30/40, Sample 73/512
+Fra:1 Mem:77.83M (0.00M, Peak 82.33M) | Time:00:18.06 | Remaining:00:05.62 | Mem:11.92M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 30/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:18.06 | Remaining:00:05.62 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 31/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:18.26 | Remaining:00:05.40 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 31/40, Sample 174/512
+Fra:1 Mem:77.83M (0.00M, Peak 82.33M) | Time:00:18.64 | Remaining:00:04.98 | Mem:11.92M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 31/40, Sample 512/512
+Fra:1 Mem:78.95M (0.00M, Peak 82.33M) | Time:00:18.64 | Remaining:00:04.98 | Mem:13.04M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 32/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:19.06 | Remaining:00:04.70 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 33/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:19.26 | Remaining:00:04.49 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 33/40, Sample 168/512
+Fra:1 Mem:77.83M (0.00M, Peak 82.33M) | Time:00:19.68 | Remaining:00:04.07 | Mem:11.92M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 33/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:19.69 | Remaining:00:04.07 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 34/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:20.26 | Remaining:00:03.46 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 34/40, Sample 491/512
+Fra:1 Mem:77.83M (0.00M, Peak 82.33M) | Time:00:20.29 | Remaining:00:03.44 | Mem:11.92M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 34/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:20.30 | Remaining:00:03.44 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 35/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:20.89 | Remaining:00:02.81 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 36/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:21.26 | Remaining:00:02.42 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 36/40, Sample 321/512
+Fra:1 Mem:77.83M (0.00M, Peak 82.33M) | Time:00:21.49 | Remaining:00:02.18 | Mem:11.92M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 36/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:21.49 | Remaining:00:02.18 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 37/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:22.13 | Remaining:00:01.56 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 38/40, Sample 512/512
+Fra:1 Mem:80.08M (0.00M, Peak 82.33M) | Time:00:22.26 | Remaining:00:01.42 | Mem:14.17M, Peak:14.17M | Scene, RenderLayer | Path Tracing Tile 38/40, Sample 113/512
